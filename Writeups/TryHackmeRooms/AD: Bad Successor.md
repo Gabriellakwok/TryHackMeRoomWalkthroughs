@@ -1,4 +1,4 @@
-# TryHackMe- AD: Bad Successor room Walkthrough
+# TryHackMe- AD: Bad Successor Walkthrough
 So I did this room a few days ago, and decided to do a writeup of it.
 
 ## Task 1 Introduction
