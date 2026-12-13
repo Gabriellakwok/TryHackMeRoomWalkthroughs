@@ -53,7 +53,7 @@ Check for LD_PRELOAD (with the env_keep option)
 Write a simple C code compiled as a shared object (.so extension) file
 Run the program with sudo rights and the LD_PRELOAD option pointing to our .so file”_
 
-We did the first step already: `LD_PRELOAD` id present with the env_keep option.
+We did the first step already: `LD_PRELOAD` is present with the env_keep option.
 
 So it’s time for the C code:
 
@@ -254,7 +254,7 @@ And in the output:
 
 <img width="1400" height="152" alt="image" src="https://github.com/user-attachments/assets/846bd452-1690-4b1d-a685-e8def201fc84" />
 
-Answer: **opt/path/mywhoami**
+Answer: **/opt/path/mywhoami**
 
 ---
 
